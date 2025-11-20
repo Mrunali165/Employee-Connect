@@ -1,0 +1,129 @@
+.contact-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #c7d2fe, #dbeafe);
+  color: #1e293b;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-header h1 {
+  font-size: 3rem;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.contact-header p {
+  font-size: 1.1rem;
+  color: #475569;
+  margin-top: 0.5rem;
+}
+
+/* Contact Info Cards */
+.contact-info-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 4rem;
+}
+
+.info-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 1.4rem;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.25);
+}
+
+.info-icon {
+  width: 45px;
+  height: 45px;
+  color: #1d4ed8;
+  margin-bottom: 1rem;
+}
+
+/* Contact Form */
+.contact-form-section {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+  margin-bottom: 4rem;
+}
+
+.contact-form-section h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.input-box {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 2px solid #bfdbfe;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #3b82f6;
+}
+
+.textarea {
+  resize: none;
+}
+
+.send-btn {
+  background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+  padding: 0.9rem 1.5rem;
+  border-radius: 1rem;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.send-btn:hover {
+  opacity: 0.9;
+}
+
+/* Bottom message */
+.contact-bottom {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #475569;
+  font-size: 1.1rem;
+}
